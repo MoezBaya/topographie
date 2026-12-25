@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+# PaddleOCR 2.x : l'API (use_angle_cls, show_log, ocr(..., cls=True)) change en 3.x.
+# Les versions sont donc figées sur une combinaison éprouvée.
+paddleocr==2.10.0
+paddlepaddle==2.6.2
+opencv-python
+numpy<2
+python-multipart
